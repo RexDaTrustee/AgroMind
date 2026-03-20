@@ -1,0 +1,2 @@
+# AgroMind
+Agriculture Al functions
